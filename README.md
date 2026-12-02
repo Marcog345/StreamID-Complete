@@ -9,7 +9,7 @@
 
 </div>
 
-> **Professores(as):** Henderson, Peterson, Kleber Geli e João Francisco  
+> **Professores(as):** Henderson, Peterson, Kleber Geli e João Francisco e Thiago 
 > **Ano:** 2026  
 > **Turma/Curso:** 3DI - SESI  
 
