@@ -30,8 +30,8 @@ Por meio de um painel web intuitivo, o usuário envia **imagens e vídeos**, org
 
 | Foto | Nome Completo | Turma | GitHub |
 | :---: | :--- | :---: | :---: |
-| <img src="./docs/imagens/nikito.jpeg" width="60" height="60" alt="Nicolas Vieira Santana"> | **Nicolas Vieira Santana** | 3DI SESI - 2026 | [@nicolasv1eir4](https://github.com/nicolasv1eir4) |
-| <img src="./docs/imagens/marco.jpeg" width="60" height="60" alt="Marco Antônio Souza Santos"> | **Marco Antônio Souza Santos** | 3DI SESI - 2026 | [@Marcog345](https://github.com/Marcog345) |
+| <img src="https://github.com/nicolasv1eir4.png" width="60" height="60" alt="Nicolas Vieira Santana"> | **Nicolas Vieira Santana** | 3DI SESI - 2026 | [@nicolasv1eir4](https://github.com/nicolasv1eir4) |
+| <img src="https://github.com/Marcog345.png" width="60" height="60" alt="Marco Antônio Souza Santos"> | **Marco Antônio Souza Santos** | 3DI SESI - 2026 | [@Marcog345](https://github.com/Marcog345) |
 
 ---
 
