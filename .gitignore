@@ -1,0 +1,28 @@
+# Dependências
+node_modules/
+vendor/
+venv/
+.venv/
+__pycache__/
+
+# Variáveis de ambiente e segredos
+.env
+.env.local
+.env.*.local
+
+# Builds e temporários
+dist/
+build/
+out/
+*.log
+*.tmp
+
+# IDEs e Sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Mobile (ignora APKs soltos, mas libera o APK oficial em docs/relatorios)
+*.apk
+!docs/relatorios/*.apk
